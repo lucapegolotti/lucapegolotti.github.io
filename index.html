@@ -105,12 +105,66 @@
             <!-- Copy from here to add new papers -->
             <div class="row align-items-center publication">
                 <div class="col-md-3 justify-content-center align-middle">
+                    <img class="img-fluid paper-img" src="img/ppg_hybrid_inference.jpg">
+                </div>
+                <div class="col-md-9 justify-content-center align-middle">
+                    <div class="publication-text">Behrmann, J., Cervera, M. R., Wehenkel, A., Miller, A. C., Cerussi, A., Jain, P., Venugopal, V., Yan, S., Sapiro, G., Pegolotti, L., & Jacobsen, J. H. (2026). <span class="paper-title">Inferring optical tissue properties from photoplethysmography using hybrid amortized inference.</span> Machine Learning: Health 2 (1), 015012</div>
+                    <span>[
+                    <a href="https://doi.org/10.1088/3049-477x/ae4a96" 
+                        target="_blank"
+                        class="link">Paper</a>
+                    ]
+                    </span>
+                    <span>[
+                        <span id="abstract-ppg"
+                            class="abstract-extender">Abstract <i id="arrow-ppg" class="fa-solid fa-caret-right"></i></span>
+                    ]
+                    </span>
+                </div>
+                <div class="col-md-12 justify-content-center">
+                    <p id="abstract-text-ppg" class="abstract-text">
+                        Smart wearables enable continuous tracking of established biomarkers such as heart rate, heart rate variability, and blood oxygen saturation via photoplethysmography (PPG). Beyond these metrics, PPG waveforms contain richer physiological information, as recent deep learning (DL) studies demonstrate. However, DL models often rely on features with unclear physiological meaning, creating a tension between predictive power, clinical interpretability, and sensor design. We address this gap by introducing PPGen, a biophysical model that relates PPG signals to interpretable physiological and optical parameters. Building on PPGen, we propose hybrid amortized inference (HAI), enabling fast, robust, and scalable estimation of relevant physiological parameters from PPG signals while correcting for model misspecification. In extensive in-silico experiments, we show that HAI can accurately infer physiological parameters under the considered noise and sensor conditions. Our results illustrate a path toward PPG models that retain the fidelity needed for DL-based features while supporting clinical interpretation and informed hardware design.
+                    </p>
+                </div>
+            </div>
+            <!-- until here -->
+
+            <!-- Copy from here to add new papers -->
+            <div class="row align-items-center publication">
+                <div class="col-md-3 justify-content-center align-middle">
+                    <img class="img-fluid paper-img" src="img/aortic_autodecoder.jpg">
+                </div>
+                <div class="col-md-9 justify-content-center align-middle">
+                    <div class="publication-text">Tenderini, R., Pegolotti, L., Kong, F., Pagani, S., Regazzoni, F., Marsden, A. L., & Deparis, S. (2025). <span class="paper-title">Deformable registration and generative modelling of aortic anatomies by auto-decoders and neural ODEs.</span> npj Biological Physics and Mechanics 2 (1), 26</div>
+                    <span>[
+                    <a href="https://doi.org/10.1038/s44341-025-00029-z" 
+                        target="_blank"
+                        class="link">Paper</a>
+                    ]
+                    </span>
+                    <span>[
+                        <span id="abstract-aortic"
+                            class="abstract-extender">Abstract <i id="arrow-aortic" class="fa-solid fa-caret-right"></i></span>
+                    ]
+                    </span>
+                </div>
+                <div class="col-md-12 justify-content-center">
+                    <p id="abstract-text-aortic" class="abstract-text">
+                        Accurate registration of vascular shapes is essential for comparing anatomical geometries, extracting reliable measurements, and generating realistic models in cardiovascular research. Conventional surface registration methods often face limitations in efficiency, scalability, and generalization across shape cohorts. In this work, we present AD–SVFD, a deep learning framework that simultaneously performs deformable registration of vascular geometries to a pre–defined reference anatomy and enables the synthesis of new shapes. AD–SVFD represents each geometry as a point cloud and models ambient deformations as solutions at unit time of ordinary differential equations (ODEs), whose time–independent right–hand sides are parameterized by neural networks. Registration is optimized by minimizing the Chamfer distance between deformed and reference geometries, while shape generation is achieved by integrating the ODE backward in time from sampled latent codes. A distinctive auto–decoder architecture associates each anatomy with a low–dimensional embedding, jointly optimized with the network parameters during training, and fine–tuned at inference, reducing computational overhead. Numerical experiments on healthy aortic anatomies demonstrate the capability of AD–SVFD to yield accurate approximations at competitive computational costs. Compared to existing approaches, our model offers an efficient, unified framework for processing multiple shapes and robustly generating plausible geometries.
+                    </p>
+                </div>
+            </div>
+            <!-- until here -->
+
+            <!-- Copy from here to add new papers -->
+            <div class="row align-items-center publication">
+                <div class="col-md-3 justify-content-center align-middle">
                     <img class="img-fluid paper-img" src="img/bayesian_0d3d.png">
                 </div>
                 <div class="col-md-9 justify-content-center align-middle">
-                    <div class="publication-text">Richter, J., Nitzler, J., Pegolotti, L., Menon, K., Biehler, J., Wall W. A., Schiavazzi D. E., Marsden A. L., & Pfaller M. R. <span class="paper-title">Bayesian Windkessel calibration using optimized zero-dimensional surrogate models.</span> Philosophical Transactions A 383 (2292), 20240223</div>
+                    <div class="publication-text">Richter, J., Nitzler, J., Pegolotti, L., Menon, K., Biehler, J., Wall W. A., Schiavazzi D. E., Marsden A. L., & Pfaller M. R. (2025). <span class="paper-title">Bayesian Windkessel calibration using optimized zero-dimensional surrogate models.</span> Philosophical Transactions of the Royal Society A 383(2292), 20240223</div>
                     <span>[
-                    <a href="https://www.nature.com/articles/s41746-025-01542-0" 
+                    <a href="https://doi.org/10.1098/rsta.2024.0223" 
                         target="_blank"
                         class="link">Paper</a>
                     ]
@@ -135,7 +189,7 @@
                     <img class="img-fluid paper-img" src="img/red_teaming.png">
                 </div>
                 <div class="col-md-9 justify-content-center align-middle">
-                    <div class="publication-text">Many authors contributed to this paper. <span class="paper-title">Red teaming ChatGPT in medicine to yield real-world insights on model behavior.</span> npj Digital Medicine 8 (1), 149</div>
+                    <div class="publication-text">Chang, C. T., et al. (2025). <span class="paper-title">Red teaming ChatGPT in medicine to yield real-world insights on model behavior.</span> npj Digital Medicine 8 (1), 149</div>
                     <span>[
                     <a href="https://www.nature.com/articles/s41746-025-01542-0" 
                         target="_blank"
@@ -190,7 +244,7 @@
                     <img class="img-fluid paper-img" src="img/leveraging_cardio.png">
                 </div>
                 <div class="col-md-9 justify-content-center align-middle">
-                    <div class="publication-text">Manduchi, L., Wehenkel, A., Behrman, A., Pegolotti, L., Miller, A. C., Sener, O., Cuturi, M., Sapiro, G., & Jacobsen, J. H. (2025). <span class="paper-title">Leveraging Cardiovascular Simulations for In-Vivo Prediction of Cardiac Biomarkers.</span> arXiv preprint arXiv:2412.17542</div>
+                    <div class="publication-text">Manduchi, L., Wehenkel, A., Behrmann, J., Pegolotti, L., Miller, A. C., Sener, O., Cuturi, M., Sapiro, G., & Jacobsen, J. H. (2025). <span class="paper-title">Leveraging Cardiovascular Simulations for In-Vivo Prediction of Cardiac Biomarkers.</span> arXiv preprint arXiv:2412.17542</div>
                     <span>[
                     <a href="https://arxiv.org/abs/2412.17542" 
                         target="_blank"
@@ -217,7 +271,7 @@
                     <img class="img-fluid paper-img" src="img/novel_lstm.png">
                 </div>
                 <div class="col-md-9 justify-content-center align-middle">
-                    <div class="publication-text">Iacovelli, A. Pegolotti, L., Pfaller, M. R., Salvador, M., Stoppa, E., Santambrogio, M. D, & Marsden, A. L. (2023). <span class="paper-title">A Novel LSTM and Graph Neural Networks Approach for Cardiovascular Simulations.</span> 2024 IEEE EMBS International Conference on Biomedical and Health Informatics (BHI).</div>
+                    <div class="publication-text">Iacovelli, A., Pegolotti, L., Pfaller, M. R., Salvador, M., Stoppa, E., Santambrogio, M. D, & Marsden, A. L. (2024). <span class="paper-title">A Novel LSTM and Graph Neural Networks Approach for Cardiovascular Simulations.</span> 2024 IEEE EMBS International Conference on Biomedical and Health Informatics (BHI).</div>
                     <span>[
                     <a href="https://ieeexplore.ieee.org/abstract/document/10913800" 
                         target="_blank"
@@ -242,7 +296,7 @@
                     <img class="img-fluid paper-img" src="img/rom_book.png">
                 </div>
                 <div class="col-md-9 justify-content-center align-middle">
-                    <div class="publication-text">Pfaller, M. R., Pegolotti, L.,, Rubio, N. L., Pham, J., & Marsden, A. L. (2024). <span class="paper-title">Reduced-order modeling of cardiovascular hemodynamics.</span> Biomechanics of the Aorta</div>
+                    <div class="publication-text">Pfaller, M. R., Pegolotti, L., Rubio, N. L., Pham, J., & Marsden, A. L. (2024). <span class="paper-title">Reduced-order modeling of cardiovascular hemodynamics.</span> Biomechanics of the Aorta</div>
                     <span>[
                     <a href="https://www.sciencedirect.com/science/article/abs/pii/B9780323954846000166" 
                         target="_blank"
@@ -630,7 +684,7 @@
             </div>
         </div>
 
-        <div class="footer-copyright footer" style="margin-top: 40px;">© 2025 Luca Pegolotti</div>
+        <div class="footer-copyright footer" style="margin-top: 40px;">© 2026 Luca Pegolotti</div>
         <!-- Optional JavaScript -->
         <!-- jQuery first, then Popper.js, then Bootstrap JS -->
         <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>

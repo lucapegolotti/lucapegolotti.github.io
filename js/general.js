@@ -1,13 +1,11 @@
 $('.abstract-extender').click(function() {
     var id = this.id.replace('abstract-','');
-    if ($('#arrow-' + id).hasClass('fa-caret-right')) {
-        $('#arrow-' + id).removeClass('fa-caret-right');
-        $('#arrow-' + id).addClass('fa-caret-down');
+    if (!$('#arrow-' + id).hasClass('caret-open')) {
+        $('#arrow-' + id).addClass('caret-open');
         document.getElementById('abstract-text-' + id).style.display = 'block';
     }
     else {
-        $('#arrow-' + id).removeClass('fa-caret-down');
-        $('#arrow-' + id).addClass('fa-caret-right');
+        $('#arrow-' + id).removeClass('caret-open');
         document.getElementById('abstract-text-' + id).style.display = 'none';
     }
 

@@ -1,0 +1,107 @@
+% Source for docs/cvPegolotti.pdf. Build with: lualatex cvPegolotti.tex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=0.5in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage{pifont}
+\usepackage{fontawesome}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{cvblue}{RGB}{18,49,176}
+\definecolor{cvlightblue}{RGB}{154,173,252}
+\hypersetup{colorlinks=true, urlcolor=cvblue, linkcolor=cvblue, pdftitle={Luca Pegolotti - CV}, pdfauthor={Luca Pegolotti}}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\titleformat{\section}{\large\bfseries\color{cvblue}}{}{0pt}{}[{\color{cvblue}\titlerule}]
+\titlespacing*{\section}{0pt}{5pt}{3pt}
+
+\newcommand{\mainbullet}{{\color{cvlightblue}\ding{70}}}
+\newcommand{\subbullet}{{\color{cvlightblue}\scriptsize\ding{213}}}
+
+\setlist[itemize,1]{label=\mainbullet, leftmargin=14pt, labelsep=4pt, itemsep=0pt, topsep=0pt, parsep=0pt, partopsep=0pt}
+\setlist[itemize,2]{label=\subbullet, leftmargin=14pt, labelsep=4pt, itemsep=0pt, topsep=0pt, parsep=0pt}
+
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2}
+
+\begin{document}
+
+\begin{center}
+    {\huge\bfseries\color{cvblue} LUCA PEGOLOTTI}\\[8pt]
+    \faPhone\ \ +41 783006427 \hspace{18pt}
+    \faEnvelope\ \href{mailto:pegolotti.luca@gmail.com}{pegolotti.luca@gmail.com} \hspace{18pt}
+    \faUser\ \href{https://lucapegolotti.github.io}{lucapegolotti.github.io} \hspace{18pt}
+    \faGraduationCap\ \href{https://scholar.google.com/citations?hl=en&user=pDNCwVcAAAAJ&view_op=list_works&sortby=pubdate}{Google Scholar}
+\end{center}
+\vspace{-6pt}
+
+\section*{SUMMARY}
+\begin{itemize}
+    \item CTO and co-founder of Nucleo Research, leading the technical work on AI for oncology imaging.
+    \item Background in machine learning, computational science, and simulation of the cardiovascular system (PhD at EPFL, postdocs at Stanford University and Apple Health AI); co-authored 10+ journal papers.
+    \item Experience in developing machine learning algorithms for biomedical applications using multimodal data.
+    \item Proficient in C, C++, Python, and MATLAB, with experience teaching C++ programming and high-performance computing (MPI, CUDA) during PhD.
+    \item Took part in the \href{https://rsvp.withgoogle.com/events/google-generative-ai-intensive}{Generative AI Intensive Course with Google 2025} (Gemini API, grounding, RAG, agents).
+\end{itemize}
+
+\section*{EXPERIENCE}
+\begin{itemize}
+    \item \entry{CTO \& Co-founder at Nucleo Research, Zürich (CH)}{2025 - present}
+    \begin{itemize}
+        \item Co-founded the company
+        \item Lead the technical work on AI that helps clinicians find, measure, and track cancer in routine scans
+    \end{itemize}
+    \item \entry{Postdoctoral researcher at Apple Health AI, Zürich (CH)}{November 2023 - March 2025}
+    \begin{itemize}
+        \item Developed algorithms combining physics and machine learning for sensor data
+        \item Worked both on fundamental and product-oriented research
+    \end{itemize}
+    \item \entry{Postdoctoral researcher at Stanford University, Stanford (USA)}{August 2021 - October 2023}
+    \begin{itemize}
+        \item Developed 1D reduced order models--a modified version of Deepmind's MeshGraphNet--for cardiovascular simulations using graph neural networks, which led to collaboration with the \href{https://developer.nvidia.com/blog/enabling-greater-patient-specific-cardiovascular-care-with-ai-surrogates/}{NVIDIA Modulus team}
+        \item Created and led development of the Vascular Model Repository website (\href{https://www.vascularmodel.com}{www.vascularmodel.com})
+    \end{itemize}
+    \item \entry{Postdoctoral researcher at EPFL, Lausanne (CH)}{January 2021 - June 2021}
+    \begin{itemize}
+        \item Finalized C++ code developed during PhD for reduction techniques in PDEs
+    \end{itemize}
+    \item \entry{Software Engineering Intern at Siemens AG, München (DE)}{February 2016 - August 2016}
+    \begin{itemize}
+        \item Implemented concurrent data structures and algorithms for the EMB\textsuperscript{2} C++ library for parallel computations
+    \end{itemize}
+\end{itemize}
+
+\section*{EDUCATION}
+\begin{itemize}
+    \item \entry{PhD in Applied Mathematics}{March 2017 - December 2020}\\
+    EPFL, École Polytechnique Fédérale de Lausanne, Lausanne (CH)
+    \item \entry{Ignite Program, Stanford Graduate School of Business}{January 2023 - March 2023}\\
+    Stanford University, Stanford (USA)
+    \item \entry{Visiting Researcher}{January 2020 - April 2020}\\
+    Stanford University, Stanford (USA)
+    \item \entry{M.Sc. in Computational Science and Engineering}{September 2014 - January 2017}\\
+    EPFL, Lausanne (CH)
+    \item \entry{B.Sc. in Mathematical Engineering}{September 2011 - September 2014}\\
+    Politecnico di Milano, Milano (IT)
+\end{itemize}
+
+\section*{SELECT PUBLICATIONS}
+\begin{itemize}
+    \item Jens Behrmann, \ldots, \textbf{Luca Pegolotti}, and Jörn-Henrik Jacobsen. ``Inferring optical tissue properties from photoplethysmography using hybrid amortized inference.'' Machine Learning: Health 2 (2026): 015012
+    \item Riccardo Tenderini, \textbf{Luca Pegolotti}, et al. ``Deformable registration and generative modelling of aortic anatomies by auto-decoders and neural ODEs.'' npj Biological Physics and Mechanics 2 (2025): 26
+    \item \textbf{Luca Pegolotti}, Martin R. Pfaller, Natalia Rubio, et al. ``Learning Reduced-Order Models for cardiovascular simulations with Graph Neural Networks.'' Computers in Biology and Medicine 168 (2024): 107676
+    \item \textbf{Luca Pegolotti}, Martin Pfaller, Alison L. Marsden, and Simone Deparis. ``Model order reduction of flow based on a modular geometrical approximation of blood vessels.'' Computer Methods in Applied Mechanics and Engineering 380 (2021): 113762
+\end{itemize}
+
+\section*{SKILLS}
+\textbf{Programming:} C, C++, Python, MATLAB, proficient in ML frameworks (PyTorch, Tensorflow, scikit)\\
+\textbf{Software:} Familiar with software engineering best practices and tools (e.g, Git and continuous integration)\\
+\textbf{Soft skills:} Technical communication, teaching \& mentoring, fast learner\\
+\textbf{Languages:} Italian (native), English (C2/C1), French (B2), Mandarin (Basic)
+
+\end{document}

@@ -1,7 +1,6 @@
 .gallery-container {
-    width: 80%;
-    margin: auto;
-    padding: 30px 0px;
+    width: 100%;
+    padding: 10px 0px 30px;
 }
 
 .gallery-container > a {
